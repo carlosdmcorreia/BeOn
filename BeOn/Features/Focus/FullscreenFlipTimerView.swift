@@ -7,8 +7,6 @@
 
 import SwiftUI
 
-import SwiftUI
-
 struct FullscreenFlipTimerView: View {
     @ObservedObject var timerModel: TimerModel
 
